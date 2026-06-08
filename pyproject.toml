@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orcbrew-to-foundry"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+orcbrew-to-foundry = "orcbrew_to_foundry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
